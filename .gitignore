@@ -1,0 +1,28 @@
+# Private Slides (Must remain local)
+**/*.pdf
+consolidated-slides/
+
+# Datasets
+**/*.csv
+**/*.xlsx
+**/*.rds
+**/*.RData
+
+# Generated Output Assets (Re-generatable via code)
+**/assets/
+
+# Raw extracted slide text (local processing artifacts)
+**/notes/extracted_raw_text.txt
+
+# R Environment & Session Files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# External Raw Reference Materials
+Aptech-Data Science with R - Sourcecode_1/
+
+# System Files
+.DS_Store
+Thumbs.db
